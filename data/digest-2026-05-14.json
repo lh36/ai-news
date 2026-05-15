@@ -1,0 +1,297 @@
+{
+  "date": "2026-05-14",
+  "generated_at": "2026-05-14T15:45:51.603330+00:00",
+  "total_articles": 16,
+  "grade_counts": {
+    "S": 0,
+    "A": 0,
+    "B": 12,
+    "C": 4
+  },
+  "articles": [
+    {
+      "id": "225edeae243dc0c9",
+      "title": "Hermes Unlocks Self-Improving AI Agents, Powered by NVIDIA RTX PCs and DGX Spark",
+      "link": "https://blogs.nvidia.com/blog/rtx-ai-garage-hermes-agent-dgx-spark/",
+      "source": "NVIDIA",
+      "source_tier": 1,
+      "published": "2026-05-13T13:00:10+00:00",
+      "summary": "Agentic AI is changing the way users get work done. Following the success of OpenClaw, the community is embracing new open source agentic frameworks. The latest is Hermes Agent, which crossed 140,000 GitHub stars in under three months.",
+      "score": 61.3,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_01cec4d241",
+      "cross_sources": [
+        "NVIDIA",
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "a814d9191a46ad82",
+      "title": "NVIDIA Spectrum-X — the Open, AI-Native Ethernet Fabric — Sets the Standard for Gigascale AI, Now With MRC",
+      "link": "https://blogs.nvidia.com/blog/spectrum-x-ethernet-mrc/",
+      "source": "NVIDIA",
+      "source_tier": 1,
+      "published": "2026-05-06T11:30:20+00:00",
+      "summary": "The race to build the world’s most powerful AI factories demands networking that keeps pace with the ambitions of AI itself. NVIDIA Spectrum-X Ethernet scale-out infrastructure stands at the forefront of that race as the most advanced AI networking technology available today, deployed by industry leaders who can’t afford to compromise on performance, resilience or […]",
+      "score": 56.7,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_0136bd52cc",
+      "cross_sources": [
+        "NVIDIA",
+        "NVIDIA",
+        "NVIDIA",
+        "NVIDIA",
+        "VentureBeat"
+      ]
+    },
+    {
+      "id": "12cf6962a3c40a05",
+      "title": "GridSFM: A new, small foundation model for the electric grid",
+      "link": "https://www.microsoft.com/en-us/research/blog/gridsfm-a-new-small-foundation-model-for-the-electric-grid/",
+      "source": "Microsoft Research",
+      "source_tier": 1,
+      "published": "2026-05-13T16:00:20+00:00",
+      "summary": "Introducing GridSFM, a small foundation model that can predict AC optimal power flow in milliseconds, boosting efficiency and unlocking cost savings. Learn how GridSFM gives grid operators direct visibility into congestion, stability, and system health. The post GridSFM: A new, small foundation model for the electric grid appeared first on Microsoft Research .",
+      "score": 54.9,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_0102420056",
+      "cross_sources": [
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research"
+      ]
+    },
+    {
+      "id": "d79722ca11656165",
+      "title": "On the Size Complexity and Decidability of First-Order Progression",
+      "link": "https://arxiv.org/abs/2605.12691",
+      "source": "arXiv AI",
+      "source_tier": 3,
+      "published": "2026-05-14T04:00:00+00:00",
+      "summary": "arXiv:2605.12691v1 Announce Type: new Abstract: Progression, the task of updating a knowledge base to reflect action effects, generally requires second-order logic. Identifying first-order special cases, by restricting either the knowledge base or action effects, has long been a central topic in reasoning about actions. It is known that local-effect, normal, and acyclic actions, three increasingly expressive classes, admit first-order progression. However, a systematic analysis of the size of su",
+      "score": 53.6,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_0017a9011f",
+      "cross_sources": [
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv ML"
+      ]
+    },
+    {
+      "id": "fc66ffe3e4ca4ad6",
+      "title": "Claude Code costs up to $200 a month. Goose does the same thing for free.",
+      "link": "https://venturebeat.com/infrastructure/claude-code-costs-up-to-usd200-a-month-goose-does-the-same-thing-for-free",
+      "source": "VentureBeat",
+      "source_tier": 2,
+      "published": "2026-01-19T14:00:00+00:00",
+      "summary": "The artificial intelligence coding revolution comes with a catch: it's expensive. Claude Code , Anthropic's terminal-based AI agent that can write, debug, and deploy code autonomously, has captured the imagination of software developers worldwide. But its pricing — ranging from $20 to $200 per month depending on usage — has sparked a growing rebellion among the very programmers it aims to serve. Now, a free alternative is gaining traction. Goose , an open-source AI agent developed by Block (the ",
+      "score": 51.5,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_00fdb81e3b",
+      "cross_sources": [
+        "VentureBeat"
+      ]
+    },
+    {
+      "id": "03db7845f8d5e2fc",
+      "title": "Meet AntAngelMed: A 103B-Parameter Open-Source Medical Language Model Built on a 1/32 Activation-Ratio MoE Architecture",
+      "link": "https://www.marktechpost.com/2026/05/12/meet-antangelmed-a-103b-parameter-open-source-medical-language-model-built-on-a-1-32-activation-ratio-moe-architecture/",
+      "source": "MarkTechPost",
+      "source_tier": 3,
+      "published": "2026-05-12T21:21:47+00:00",
+      "summary": "MedAIBase has released AntAngelMed, a 103B-parameter open-source medical language model that uses a 1/32 activation-ratio Mixture-of-Experts (MoE) architecture to activate only 6.1B parameters at inference time, matching the performance of roughly 40B dense models while exceeding 200 tokens per second on H20 hardware. Built on Ling-flash-2.0 and trained through a three-stage pipeline of continual pre-training, supervised fine-tuning, and GRPO-based reinforcement learning, the model ranks first a",
+      "score": 49.7,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_02505bd781",
+      "cross_sources": [
+        "MarkTechPost"
+      ]
+    },
+    {
+      "id": "c340f201cc162e26",
+      "title": "NVIDIA and SAP Bring Trust to Specialized Agents",
+      "link": "https://blogs.nvidia.com/blog/sap-specialized-agents/",
+      "source": "NVIDIA",
+      "source_tier": 1,
+      "published": "2026-05-12T12:30:56+00:00",
+      "summary": "Announced today at SAP Sapphire — where NVIDIA founder and CEO Jensen Huang joined SAP CEO Christian Klein’s keynote by video — SAP and NVIDIA’s expanded collaboration helps enterprises run specialized agents with security and governance controls.",
+      "score": 49.2,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_01cdcab020",
+      "cross_sources": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "b71d225e844731d1",
+      "title": "Anthropic courts a new kind of customer: small business owners",
+      "link": "https://techcrunch.com/2026/05/13/anthropic-courts-a-new-kind-of-customer-small-business-owners/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-13T16:00:00+00:00",
+      "summary": "For founders and investors, Anthropic's new offering signals that the AI platform wars are expanding downmarket and that the next major battleground for user acquisition isn't the Fortune 500; it's the 36 million small businesses that make up the backbone of the U.S. economy.",
+      "score": 48.9,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_007d21ac27",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "cae617313d4468bb",
+      "title": "Uber uses OpenAI to help people earn smarter and book faster",
+      "link": "https://openai.com/index/uber",
+      "source": "OpenAI",
+      "source_tier": 1,
+      "published": "2026-05-06T00:00:00+00:00",
+      "summary": "Uber uses OpenAI to power AI assistants and voice features that help drivers earn smarter and riders book faster across a global real-time marketplace.",
+      "score": 48.8,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_019c393a9b",
+      "cross_sources": [
+        "OpenAI",
+        "TechCrunch",
+        "OpenAI",
+        "OpenAI",
+        "OpenAI",
+        "OpenAI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "fe549dd655630bb6",
+      "title": "Retrieval is Cheap, Show Me the Code: Executable Multi-Hop Reasoning for Retrieval-Augmented Generation",
+      "link": "https://arxiv.org/abs/2605.12975",
+      "source": "arXiv AI",
+      "source_tier": 3,
+      "published": "2026-05-14T04:00:00+00:00",
+      "summary": "arXiv:2605.12975v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) has become a standard approach for knowledge-intensive question answering, but existing systems remain brittle on multi-hop questions, where solving the task requires chaining multiple retrieval and reasoning steps. Key challenges are that current methods represent reasoning through free-form natural language, where intermediate states are implicit, retrieval queries can drift from intended entities, and errors ",
+      "score": 48.6,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_01f1259b61",
+      "cross_sources": [
+        "arXiv AI"
+      ]
+    },
+    {
+      "id": "726e546f3eb21860",
+      "title": "Building a safe, effective sandbox to enable Codex on Windows",
+      "link": "https://openai.com/index/building-codex-windows-sandbox",
+      "source": "OpenAI",
+      "source_tier": 1,
+      "published": "2026-05-13T11:00:00+00:00",
+      "summary": "Learn how OpenAI built a secure sandbox for Codex on Windows, enabling safe, efficient coding agents with controlled file access and network restrictions.",
+      "score": 48.0,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_021cb9a4e1",
+      "cross_sources": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "269952003d5cf3a0",
+      "title": "Moltbook Moderation: Uncovering Hidden Intent Through Multi-Turn Dialogue",
+      "link": "https://arxiv.org/abs/2605.12856",
+      "source": "arXiv AI",
+      "source_tier": 3,
+      "published": "2026-05-14T04:00:00+00:00",
+      "summary": "arXiv:2605.12856v1 Announce Type: new Abstract: The emergence of multi-agent systems introduces novel moderation challenges that extend beyond content filtering. Agents with {\\em malicious intent} may contribute harmful content that appears benign to evade content-based moderation, while compromising the system through exploitative and malicious behavior manifested across their overall interaction patterns within the community. To address this, we introduce \\textsc{\\textbf{Bot-Mod}} (\\textsc{\\te",
+      "score": 45.3,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_002f4b9ebc",
+      "cross_sources": [
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv ML"
+      ]
+    },
+    {
+      "id": "950553fe6f2ca38e",
+      "title": "Meta’s New Reality: Record High Profits. Record Low Morale",
+      "link": "https://www.wired.com/story/meta-layoffs-bad-vibes-mark-zuckerberg-ai/",
+      "source": "Wired",
+      "source_tier": 2,
+      "published": "2026-05-14T09:00:00+00:00",
+      "summary": "Next week, Meta is cutting about 10 percent of its staff. WIRED spoke with more than a dozen current and former employees about what it's like inside a company where \"everyone is unhappy.\"",
+      "score": 43.1,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_0172f238a8",
+      "cross_sources": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "0982b415b85e0af1",
+      "title": "WhatsApp Adds Meta AI Chats That Are Built to Be Fully Private",
+      "link": "https://www.wired.com/story/whatsapp-incognito-chat-meta-ai/",
+      "source": "Wired",
+      "source_tier": 2,
+      "published": "2026-05-13T14:00:00+00:00",
+      "summary": "The company says its new Incognito Chat allows you to use its AI chatbot without anyone else—including Meta—being able to access your conversations.",
+      "score": 32.1,
+      "grade": "C",
+      "relation": "follow-up",
+      "event_id": "evt_016710347a",
+      "cross_sources": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "5e82cd6c5893ac45",
+      "title": "How finance teams use Codex",
+      "link": "https://openai.com/academy/how-finance-teams-use-codex",
+      "source": "OpenAI",
+      "source_tier": 1,
+      "published": "2026-05-12T15:00:00+00:00",
+      "summary": "See how finance teams can use Codex to build MBRs, reporting packs, variance bridges, model checks, and planning scenarios from real work inputs.",
+      "score": 30.5,
+      "grade": "C",
+      "relation": "update",
+      "event_id": "evt_021cb9a4e1",
+      "cross_sources": [
+        "OpenAI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "676ded78431b3fc1",
+      "title": "10 GitHub Repositories to Master FastAPI",
+      "link": "https://www.kdnuggets.com/10-github-repositories-to-master-fastapi",
+      "source": "KDnuggets",
+      "source_tier": 3,
+      "published": "2026-05-11T12:00:48+00:00",
+      "summary": "Learn FastAPI through templates, examples, guides, auth tools, microservices, full-stack starters, and machine learning projects.",
+      "score": 23.8,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_00eaec049b",
+      "cross_sources": [
+        "KDnuggets"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 资讯日报</title>
+<style>
+  :root {
+    --bg: #f5f5f7;
+    --surface: #ffffff;
+    --text: #1d1d1f;
+    --text-secondary: #86868b;
+    --border: #e5e5e7;
+    --accent: #0071e3;
+    --accent-hover: #0077ed;
+    --grade-s: #ff453a;
+    --grade-a: #ff9f0a;
+    --grade-b: #30d158;
+    --grade-c: #8e8e93;
+    --shadow: 0 2px 8px rgba(0,0,0,0.06);
+    --radius: 12px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1c1c1e;
+      --surface: #2c2c2e;
+      --text: #f5f5f7;
+      --text-secondary: #98989e;
+      --border: #38383a;
+      --shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 960px; margin: 0 auto; padding: 20px; }
+
+  /* Header */
+  .header {
+    text-align: center;
+    padding: 32px 0 20px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 24px;
+  }
+  .header h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.3px; }
+  .header .subtitle { color: var(--text-secondary); font-size: 14px; margin-top: 4px; display: flex; justify-content: center; gap: 16px; flex-wrap: wrap; }
+  .header .subtitle span { cursor: default; }
+  .header .controls { display: flex; justify-content: center; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+
+  /* Date navigation */
+  .date-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .date-nav button {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+    width: 36px; height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.15s;
+  }
+  .date-nav button:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .date-nav .date-label { font-size: 15px; font-weight: 600; min-width: 140px; text-align: center; }
+
+  /* Filters */
+  .filters {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+  }
+  .filter-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .filter-group label { font-size: 13px; color: var(--text-secondary); margin-right: 4px; }
+  .filter-btn {
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    color: var(--text);
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.15s;
+    white-space: nowrap;
+  }
+  .filter-btn:hover { border-color: var(--accent); color: var(--accent); }
+  .filter-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .filter-btn.grade-S.active { background: var(--grade-s); border-color: var(--grade-s); }
+  .filter-btn.grade-A.active { background: var(--grade-a); border-color: var(--grade-a); }
+  .filter-btn.grade-B.active { background: var(--grade-b); border-color: var(--grade-b); }
+  .filter-btn.grade-C.active { background: var(--grade-c); border-color: var(--grade-c); }
+
+  /* Article list */
+  .articles { display: flex; flex-direction: column; gap: 12px; }
+  .article {
+    background: var(--surface);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    box-shadow: var(--shadow);
+    transition: transform 0.1s;
+    border-left: 4px solid var(--border);
+  }
+  .article:hover { transform: translateX(2px); }
+  .article.grade-S { border-left-color: var(--grade-s); }
+  .article.grade-A { border-left-color: var(--grade-a); }
+  .article.grade-B { border-left-color: var(--grade-b); }
+  .article.grade-C { border-left-color: var(--grade-c); }
+
+  .article-header { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 6px; }
+  .grade-badge {
+    flex-shrink: 0;
+    width: 28px; height: 28px;
+    border-radius: 6px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 13px; font-weight: 700; color: #fff;
+  }
+  .grade-badge.S { background: var(--grade-s); }
+  .grade-badge.A { background: var(--grade-a); }
+  .grade-badge.B { background: var(--grade-b); }
+  .grade-badge.C { background: var(--grade-c); }
+
+  .article-title {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    flex: 1;
+  }
+  .article-title a {
+    color: var(--text);
+    text-decoration: none;
+  }
+  .article-title a:hover { color: var(--accent); }
+
+  .article-meta {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    font-size: 12px;
+    color: var(--text-secondary);
+    margin-left: 38px;
+    margin-bottom: 6px;
+  }
+  .article-meta .source { font-weight: 500; }
+  .article-meta .tag {
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: var(--border);
+    font-size: 11px;
+  }
+  .article-summary {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-left: 38px;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 64px 20px;
+    color: var(--text-secondary);
+  }
+  .empty-state .icon { font-size: 48px; margin-bottom: 16px; }
+  .empty-state h3 { font-size: 18px; margin-bottom: 8px; }
+  .empty-state p { font-size: 14px; line-height: 1.6; }
+  .empty-state code {
+    background: var(--border);
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+  .empty-state .hint {
+    margin-top: 16px;
+    padding: 12px 16px;
+    background: var(--border);
+    border-radius: 8px;
+    font-size: 13px;
+    display: inline-block;
+  }
+
+  /* Loading */
+  .loading {
+    text-align: center;
+    padding: 64px 20px;
+    color: var(--text-secondary);
+  }
+  .spinner {
+    width: 32px; height: 32px;
+    border: 3px solid var(--border);
+    border-top-color: var(--accent);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+    margin: 0 auto 12px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* Source filter list */
+  .source-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    z-index: 10;
+    max-height: 240px;
+    overflow-y: auto;
+    min-width: 160px;
+  }
+  .source-list.show { display: block; }
+  .source-list label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 8px;
+    font-size: 13px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  .source-list label:hover { background: var(--border); }
+  .source-list input[type="checkbox"] { accent-color: var(--accent); }
+  .filter-wrapper { position: relative; }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .container { padding: 12px; }
+    .header h1 { font-size: 22px; }
+    .header .subtitle { font-size: 12px; }
+    .filters { gap: 8px; }
+    .filter-btn { font-size: 11px; padding: 3px 10px; }
+    .article { padding: 12px 14px; }
+    .article-title { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <h1>AI 资讯日报</h1>
+    <div class="subtitle">
+      <span id="articleCount">-</span>
+      <span id="dateDisplay">-</span>
+      <span id="sourceCount">-</span>
+    </div>
+    <div class="controls">
+      <span class="filter-btn active" data-filter="grade" data-value="all" onclick="toggleFilter(this)">全部</span>
+      <span class="filter-btn grade-S active" data-filter="grade" data-value="S" onclick="toggleFilter(this)">S 级</span>
+      <span class="filter-btn grade-A active" data-filter="grade" data-value="A" onclick="toggleFilter(this)">A 级</span>
+      <span class="filter-btn grade-B active" data-filter="grade" data-value="B" onclick="toggleFilter(this)">B 级</span>
+      <span class="filter-btn grade-C active" data-filter="grade" data-value="C" onclick="toggleFilter(this)">C 级</span>
+      <div class="filter-wrapper">
+        <span class="filter-btn" onclick="toggleSourceList()">来源 ▾</span>
+        <div class="source-list" id="sourceList"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="date-nav">
+    <button onclick="changeDate(-1)">←</button>
+    <span class="date-label" id="dateLabel">今天</span>
+    <button onclick="changeDate(1)">→</button>
+  </div>
+
+  <div id="content">
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>加载中...</p>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── State ──────────────────────────────────────────────────────
+const state = {
+  allData: null,
+  currentDate: new Date().toISOString().slice(0, 10),
+  availableDates: [],
+  activeGrades: new Set(['S', 'A', 'B', 'C']),
+  activeSources: null, // null = all
+};
+
+// ── Data Loading ───────────────────────────────────────────────
+async function loadData(date) {
+  const url = `data/digest-${date}.json`;
+  try {
+    const resp = await fetch(url);
+    if (!resp.ok) throw new Error('Not found');
+    state.allData = await resp.json();
+    return state.allData;
+  } catch {
+    return null;
+  }
+}
+
+async function loadAvailableDates() {
+  // Try today first, then walk backwards
+  const dates = [];
+  const d = new Date();
+  for (let i = 0; i < 30; i++) {
+    const ds = d.toISOString().slice(0, 10);
+    const resp = await fetch(`data/digest-${ds}.json`);
+    if (resp.ok) dates.push(ds);
+    d.setDate(d.getDate() - 1);
+  }
+  return dates;
+}
+
+// ── Rendering ──────────────────────────────────────────────────
+function render() {
+  if (!state.allData) {
+    document.getElementById('content').innerHTML = `
+      <div class="empty-state">
+        <div class="icon">📭</div>
+        <h3>暂无数据</h3>
+        <p>先运行 <code>python3 backend/main.py</code> 抓取资讯</p>
+      </div>`;
+    return;
+  }
+
+  const { articles, grade_counts } = state.allData;
+  document.getElementById('articleCount').textContent = `共 ${articles.length} 条`;
+  document.getElementById('dateDisplay').textContent = `更新于 ${state.currentDate}`;
+  document.getElementById('sourceCount').textContent = `${new Set(articles.map(a => a.source)).size} 个来源`;
+
+  // Filter
+  let filtered = articles.filter(a => {
+    if (!state.activeGrades.has(a.grade)) return false;
+    if (state.activeSources && !state.activeSources.has(a.source)) return false;
+    return true;
+  });
+
+  // Render article list
+  const container = document.getElementById('content');
+  if (filtered.length === 0) {
+    container.innerHTML = `<div class="empty-state"><div class="icon">🔍</div><h3>没有匹配的资讯</h3><p>试试调整筛选条件</p></div>`;
+    return;
+  }
+
+  let html = '<div class="articles">';
+  for (const a of filtered) {
+    const relationLabel = {
+      'new': '',
+      'update': '<span class="tag">进展</span>',
+      'follow-up': '<span class="tag">追踪</span>',
+      'duplicate': '',
+    }[a.relation] || '';
+
+    const timeAgo = formatTimeAgo(a.published);
+    html += `
+      <div class="article grade-${a.grade}">
+        <div class="article-header">
+          <div class="grade-badge ${a.grade}">${a.grade}</div>
+          <div class="article-title">
+            <a href="${a.link}" target="_blank" rel="noopener">${escapeHtml(a.title)}</a>
+          </div>
+        </div>
+        <div class="article-meta">
+          <span class="source">${escapeHtml(a.source)}</span>
+          <span>${timeAgo}</span>
+          <span>${a.score} 分</span>
+          ${relationLabel}
+        </div>
+        ${a.summary ? `<div class="article-summary">${escapeHtml(a.summary)}</div>` : ''}
+      </div>`;
+  }
+  html += '</div>';
+  container.innerHTML = html;
+
+  // Update grade counts
+  document.querySelectorAll('[data-filter="grade"]').forEach(btn => {
+    const val = btn.dataset.value;
+    if (val === 'all') {
+      btn.textContent = `全部 (${articles.length})`;
+    } else {
+      const count = grade_counts[val] || 0;
+      btn.textContent = `${val} 级 (${count})`;
+    }
+  });
+}
+
+// ── Filter Toggles ─────────────────────────────────────────────
+function toggleFilter(el) {
+  const filter = el.dataset.filter;
+  const value = el.dataset.value;
+
+  if (filter === 'grade') {
+    if (value === 'all') {
+      // Toggle all
+      const allActive = state.activeGrades.size === 4;
+      if (allActive) {
+        state.activeGrades.clear();
+        el.classList.remove('active');
+      } else {
+        state.activeGrades = new Set(['S', 'A', 'B', 'C']);
+        document.querySelectorAll('[data-filter="grade"]').forEach(b => b.classList.add('active'));
+      }
+      return;
+    }
+    if (state.activeGrades.has(value)) {
+      state.activeGrades.delete(value);
+      el.classList.remove('active');
+    } else {
+      state.activeGrades.add(value);
+      el.classList.add('active');
+    }
+  }
+  render();
+}
+
+function toggleSourceList() {
+  document.getElementById('sourceList').classList.toggle('show');
+}
+
+function buildSourceList() {
+  if (!state.allData) return;
+  const sources = [...new Set(state.allData.articles.map(a => a.source))].sort();
+  const container = document.getElementById('sourceList');
+  container.innerHTML = sources.map(s => `
+    <label>
+      <input type="checkbox" value="${escapeHtml(s)}" checked onchange="toggleSource(this)">
+      ${escapeHtml(s)}
+    </label>
+  `).join('');
+}
+
+function toggleSource(el) {
+  const source = el.value;
+  if (!state.activeSources) {
+    state.activeSources = new Set(
+      [...new Set(state.allData.articles.map(a => a.source))]
+    );
+  }
+  if (el.checked) {
+    state.activeSources.add(source);
+  } else {
+    state.activeSources.delete(source);
+  }
+  render();
+}
+
+// Close source list on outside click
+document.addEventListener('click', (e) => {
+  if (!e.target.closest('.filter-wrapper')) {
+    document.getElementById('sourceList').classList.remove('show');
+  }
+});
+
+// ── Date Navigation ────────────────────────────────────────────
+async function changeDate(delta) {
+  const currentIdx = state.availableDates.indexOf(state.currentDate);
+  if (currentIdx === -1) return;
+  const newIdx = currentIdx + delta;
+  if (newIdx < 0 || newIdx >= state.availableDates.length) return;
+  state.currentDate = state.availableDates[newIdx];
+  document.getElementById('dateLabel').textContent = formatDateLabel(state.currentDate);
+  await refreshView();
+}
+
+function formatDateLabel(dateStr) {
+  const today = new Date().toISOString().slice(0, 10);
+  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  if (dateStr === today) return '今天';
+  if (dateStr === yesterday) return '昨天';
+  const d = new Date(dateStr + 'T00:00:00');
+  return `${d.getMonth()+1}月${d.getDate()}日`;
+}
+
+function formatTimeAgo(isoStr) {
+  const now = Date.now();
+  const t = new Date(isoStr).getTime();
+  const diff = now - t;
+  const hours = diff / 3600000;
+  if (hours < 1) return `${Math.round(diff / 60000)} 分钟前`;
+  if (hours < 24) return `${Math.round(hours)} 小时前`;
+  return `${Math.round(hours / 24)} 天前`;
+}
+
+function escapeHtml(str) {
+  const div = document.createElement('div');
+  div.textContent = str;
+  return div.innerHTML;
+}
+
+// ── Main refresh ───────────────────────────────────────────────
+async function refreshView() {
+  document.getElementById('content').innerHTML = `
+    <div class="loading">
+      <div class="spinner"></div>
+      <p>加载中...</p>
+    </div>`;
+  const data = await loadData(state.currentDate);
+  if (data) {
+    state.allData = data;
+    buildSourceList();
+    render();
+  } else {
+    state.allData = null;
+    render();
+  }
+}
+
+// ── Init ───────────────────────────────────────────────────────
+async function init() {
+  // Detect file:// protocol (fetch won't work)
+  if (location.protocol === 'file:') {
+    document.getElementById('content').innerHTML = `
+      <div class="empty-state">
+        <div class="icon">⚠️</div>
+        <h3>需要通过本地服务器打开</h3>
+        <p>浏览器安全策略禁止 <code>file://</code> 直接加载数据。</p>
+        <div class="hint">
+          <strong>方式一：</strong><code>python3 -m http.server 8000</code> 然后打开 <code>http://localhost:8000</code><br><br>
+          <strong>方式二：</strong><code>bash digest.sh --serve</code><br><br>
+          <strong>方式三：</strong>或将 <code>index.html</code> 拖到 VS Code 的 Live Server 插件
+        </div>
+      </div>`;
+    return;
+  }
+
+  state.availableDates = await loadAvailableDates();
+  if (state.availableDates.length > 0) {
+    state.currentDate = state.availableDates[0];
+    document.getElementById('dateLabel').textContent = formatDateLabel(state.currentDate);
+  }
+  await refreshView();
+}
+
+init();
+</script>
+</body>
+</html>

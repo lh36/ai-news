@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/ai_digest.db
+data/digest-cron.log
+.com.user.ai-digest.plist.swp
+.claude/settings.local.json

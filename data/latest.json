@@ -1,0 +1,500 @@
+{
+  "date": "2026-05-15",
+  "generated_at": "2026-05-15T00:00:59.337781+00:00",
+  "total_articles": 29,
+  "grade_counts": {
+    "S": 0,
+    "A": 5,
+    "B": 14,
+    "C": 10
+  },
+  "articles": [
+    {
+      "id": "07229ecac6865247",
+      "title": "OpenAI’s Codex is now in the ChatGPT mobile app",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/930763/openai-codex-chatgpt-ios-android-app-preview",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T20:00:00+00:00",
+      "summary": "OpenAI is going to let users access Codex, its desktop AI tool that can write code and use apps on your computer, from the ChatGPT app on your phone. Following the surge in popularity for Anthropic's Claude Code, OpenAI has been working quickly to try and catch up, including by cutting back on \"side quests,\" […]",
+      "score": 73.0,
+      "grade": "A",
+      "relation": "follow-up",
+      "event_id": "evt_01b652a975",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "e00b21296761b16a",
+      "title": "Microsoft starts canceling Claude Code licenses",
+      "link": "https://www.theverge.com/tech/930447/microsoft-claude-code-discontinued-notepad",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T19:00:00+00:00",
+      "summary": "Microsoft first started opening up access to Claude Code in December, inviting thousands of its own developers to use Anthropic's AI coding tool daily. It was part of an effort to get project managers, designers, and other employees to experiment with coding for the first time, and sources tell me that Claude Code has proved […]",
+      "score": 73.0,
+      "grade": "A",
+      "relation": "follow-up",
+      "event_id": "evt_007c510c57",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "faa8fbd67e928d1a",
+      "title": "Cline Releases Cline SDK: An Open-Source Agent Runtime Now Powering Its CLI and Kanban, With IDE Extensions Being Migrated",
+      "link": "https://www.marktechpost.com/2026/05/14/cline-releases-cline-sdk-an-open-source-agent-runtime-now-powering-its-cli-and-kanban-with-ide-extensions-being-migrated/",
+      "source": "MarkTechPost",
+      "source_tier": 3,
+      "published": "2026-05-14T22:57:17+00:00",
+      "summary": "Cline has extracted its internal agent harness into an open-source TypeScript SDK called @cline/sdk, the same runtime now powering its CLI and Kanban, with VS Code and JetBrains extensions being migrated. The SDK is structured as a four-layer stack — @cline/shared, @cline/llms, @cline/agents, and @cline/core — with native support for plugins, subagents, CRON scheduling, checkpointing, and MCP connectors. On Terminal Benchmark 2.0, Cline CLI scored 74.2% on claude-opus-4.7, compared to Anthropic'",
+      "score": 69.0,
+      "grade": "A",
+      "relation": "follow-up",
+      "event_id": "evt_00fdb81e3b",
+      "cross_sources": [
+        "MarkTechPost"
+      ]
+    },
+    {
+      "id": "149c7fd506b76419",
+      "title": "NVIDIA, Ineffable Intelligence Team Up to Build the Future of Reinforcement Learning Infrastructure",
+      "link": "https://blogs.nvidia.com/blog/ineffable-intelligence-reinforcement-learning-infrastructure/",
+      "source": "NVIDIA",
+      "source_tier": 1,
+      "published": "2026-05-13T13:00:57+00:00",
+      "summary": "Reinforcement-learning agents — AI systems that learn by trial and error — can convert computation into new knowledge. That’s the focus of a new engineering-level collaboration between NVIDIA and Ineffable Intelligence, the London-based AI lab founded by AlphaGo architect David Silver in the wake of Ineffable’s emergence from stealth last week. “The next frontier of […]",
+      "score": 67.4,
+      "grade": "A",
+      "relation": "update",
+      "event_id": "evt_0136bd52cc",
+      "cross_sources": [
+        "NVIDIA",
+        "NVIDIA",
+        "NVIDIA",
+        "VentureBeat"
+      ]
+    },
+    {
+      "id": "c6847d164878a89a",
+      "title": "OpenAI is reportedly preparing legal action against Apple; it wouldn’t be the first partner to feel burned",
+      "link": "https://techcrunch.com/2026/05/14/openai-is-reportedly-preparing-legal-action-against-apple-it-wouldnt-be-the-first-partner-to-feel-burned/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T19:12:03+00:00",
+      "summary": "OpenAI is so frustrated with Apple over a ChatGPT integration that failed to deliver the subscribers and prominence it expected that the company is now actively exploring legal action against the iPhone maker.",
+      "score": 65.7,
+      "grade": "A",
+      "relation": "follow-up",
+      "event_id": "evt_0094189007",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "c5c2ea0df4a49f8f",
+      "title": "Clawdmeter turns your Claude Code usage stats into a tiny desktop dashboard",
+      "link": "https://techcrunch.com/2026/05/14/clawdmeter-turns-your-claude-code-usage-stats-into-a-tiny-desktop-dashboard/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T19:05:01+00:00",
+      "summary": "A new open source gadget called Clawdmeter turns Claude Code usage stats into a tiny desktop dashboard for AI coding power users.",
+      "score": 63.7,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_01b0688abe",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "70ebfd90ad8acbb1",
+      "title": "Work with Codex from anywhere",
+      "link": "https://openai.com/index/work-with-codex-from-anywhere",
+      "source": "OpenAI",
+      "source_tier": 1,
+      "published": "2026-05-14T13:00:00+00:00",
+      "summary": "Use Codex anywhere with the ChatGPT mobile app. Monitor, steer, and approve coding tasks in real time across devices and remote environments.",
+      "score": 56.4,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_021cb9a4e1",
+      "cross_sources": [
+        "OpenAI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "914021119c377402",
+      "title": "Closing time",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/931006/musk-v-altman-closing-arguments-analysis",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T22:21:46+00:00",
+      "summary": "Today was closing arguments in the Musk v. Altman trial, and I almost feel bad writing about the unbelievable demolition derby I just witnessed. Steven Molo, Musk's lawyer, stumbled over his words. He at one point called Greg Brockman - a co-defendant - Greg Altman. He erroneously claimed that Musk wasn't asking for money and […]",
+      "score": 56.3,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_00a9c0cff4",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "07495593875d008f",
+      "title": "Behold, the Elon Musk jackass trophy",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/930893/elon-musk-sam-altman-trial-ai-safety-jackass-statue",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T20:59:23+00:00",
+      "summary": "Yesterday, in Musk v. Altman, before the jurors came in, Sam Altman's team passed up what looked - from a distance - like a little league trophy. It was not. Yvonne Gonzalez Rogers had the lawyers read the inscription aloud for the press: \"Never stop being a jackass.\" It's a commemoration OpenAI employees bought for […]",
+      "score": 56.3,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_018e2d66b8",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "f34db9fe552a0221",
+      "title": "Meta brings virtual writing to everyone with Meta Ray-Ban Display glasses",
+      "link": "https://www.theverge.com/tech/930941/meta-ray-ban-display-virtual-neural-handwriting-apps-developer",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T21:08:46+00:00",
+      "summary": "Meta is rolling out new features to its Meta Ray-Ban Display smart glasses, including bringing the ability to write messages just with hand gestures to all users. You'll be able to use the feature in WhatsApp, Messenger, Instagram and with \"native Android and iOS messaging,\" Meta says. The feature, which relies on the Meta Ray-Ban […]",
+      "score": 55.5,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_0172f238a8",
+      "cross_sources": [
+        "The Verge",
+        "Wired"
+      ]
+    },
+    {
+      "id": "2616ec13c1d3721d",
+      "title": "Leaked images reveal Xbox Elite 3 controller with mysterious new buttons",
+      "link": "https://www.theverge.com/news/930902/microsoft-xbox-elite-3-controller-leak-images",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T20:52:19+00:00",
+      "summary": "Hours after a smaller Xbox Cloud Gaming controller appeared online, Brazil's Anatel regulator has also accidentally published images of what appears to be Microsoft's upcoming Xbox Elite 3 controller. Tecnoblog has posted images that show the successor to the Elite 2 controller, with an interchangeable D-Pad, paddles, and two new mysterious buttons. The Elite 3 […]",
+      "score": 55.5,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_0102420056",
+      "cross_sources": [
+        "The Verge",
+        "ArsTechnica"
+      ]
+    },
+    {
+      "id": "2dda89fac47f3fcd",
+      "title": "OpenAI says Codex is coming to your phone",
+      "link": "https://techcrunch.com/2026/05/14/openai-says-codex-is-coming-to-your-phone/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T20:58:55+00:00",
+      "summary": "The update gives users enhanced flexibility over how they can manage their workflows.",
+      "score": 55.3,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_021cb9a4e1",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "da53ffd5348152a6",
+      "title": "Helping ChatGPT better recognize context in sensitive conversations",
+      "link": "https://openai.com/index/chatgpt-recognize-context-in-sensitive-conversations",
+      "source": "OpenAI",
+      "source_tier": 1,
+      "published": "2026-05-14T00:00:00+00:00",
+      "summary": "Learn how new ChatGPT safety updates improve context awareness in sensitive conversations, helping detect risk over time and respond more safely.",
+      "score": 55.3,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_0241a9a3bc",
+      "cross_sources": [
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "b31b255edcc7600e",
+      "title": "NVIDIA Launches Nemotron 3 Nano Omni Model, Unifying Vision, Audio and Language for up to 9x More Efficient AI Agents",
+      "link": "https://blogs.nvidia.com/blog/nemotron-3-nano-omni-multimodal-ai-agents/",
+      "source": "NVIDIA",
+      "source_tier": 1,
+      "published": "2026-04-28T16:00:28+00:00",
+      "summary": "AI agent systems today juggle separate models for vision, speech and language — losing time and context as they pass data from one model to the other. Unveiled today, NVIDIA Nemotron 3 Nano Omni is an open multimodal model that brings these capabilities together into one system, enabling agents to deliver faster, smarter responses with […]",
+      "score": 51.2,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_01cec4d241",
+      "cross_sources": [
+        "NVIDIA"
+      ]
+    },
+    {
+      "id": "14dd754bcd79fa51",
+      "title": "Meta’s summer sale drops Ray-Ban’s new smart glasses to record-low prices",
+      "link": "https://www.theverge.com/gadgets/930785/meta-smart-glasses-gen-1-2-deal-sale",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T19:44:17+00:00",
+      "summary": "If you’ve been curious about Ray-Ban’s Meta smart glasses, right now they’re on sale in Meta’s biggest deal event outside Black Friday. As part of the company’s Summer Sale event, which runs through May 26th, the original model is on sale starting at $224.25 ($74 off) at Amazon, Best Buy, and directly from Meta, matching […]",
+      "score": 50.0,
+      "grade": "B",
+      "relation": "follow-up",
+      "event_id": "evt_0234516345",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "85ee1d02f7a38375",
+      "title": "Learning Transferable Latent User Preferences for Human-Aligned Decision Making",
+      "link": "https://arxiv.org/abs/2605.12682",
+      "source": "arXiv AI",
+      "source_tier": 3,
+      "published": "2026-05-14T04:00:00+00:00",
+      "summary": "arXiv:2605.12682v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as reasoning modules in many applications. While they are efficient in certain tasks, LLMs often struggle to produce human-aligned solutions. Human-aligned decision making requires accounting for both explicitly stated goals and latent user preferences that shape how ambiguous situations should be resolved. Existing approaches to incorporating such preferences either rely on extensive and repeated ",
+      "score": 49.7,
+      "grade": "B",
+      "relation": "update",
+      "event_id": "evt_0017a9011f",
+      "cross_sources": [
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv ML"
+      ]
+    },
+    {
+      "id": "acefe40125b3b942",
+      "title": "Honda’s hybrid future starts with new Accord and RDX prototypes",
+      "link": "https://www.theverge.com/transportation/931044/honda-hybrid-prototypes-accord-acura-rdx",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T22:46:55+00:00",
+      "summary": "Honda revealed prototypes of two new hybrid models, an Accord sedan and the Acura RDX SUV, during its annual business briefing this week, built on a platform that it says will begin launching next year. The RDX was announced earlier this year as Honda's first SUV to feature the next-gen version of its two-motor hybrid […]",
+      "score": 48.0,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_01d72c4d78",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "b8a26a354511cf96",
+      "title": "Metroid Prime 4: Beyond got its first big discount",
+      "link": "https://www.theverge.com/gadgets/930875/metroid-prime-4-beyond-nintendo-switch-deal-sale",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T21:38:45+00:00",
+      "summary": "The most graphically-impressive first-person shooter made for the Nintendo Switch is $20 off at Best Buy. Right now, you can buy the physical version of Metroid Prime 4: Beyond for $39.99 ($20 off). The game looks surprisingly good on the 2017 hardware, but runs way better on the Switch 2 with the additional $10 upgrade […]",
+      "score": 48.0,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_0033b6bfbd",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "1631bae6683ee0a5",
+      "title": "Linux devs are fighting the new age-gated internet",
+      "link": "https://www.theverge.com/tech/930573/age-verification-bills-linux-open-source",
+      "source": "The Verge",
+      "source_tier": 2,
+      "published": "2026-05-14T18:58:00+00:00",
+      "summary": "In January, Colorado lawmakers introduced a proposal to make operating systems collect users' ages and pass them to app developers. The bill, SB26-051, had clearly been designed for commercial platforms like iOS and Android - one of numerous plans to age-gate the internet through users' devices. It was intended to provide information that would let […]",
+      "score": 48.0,
+      "grade": "B",
+      "relation": "new",
+      "event_id": "evt_014264f3ab",
+      "cross_sources": [
+        "The Verge"
+      ]
+    },
+    {
+      "id": "658f9db2906f44b7",
+      "title": "What the jury will actually decide in the case of Elon Musk vs. Sam Altman",
+      "link": "https://techcrunch.com/2026/05/14/what-the-jury-will-actually-decide-in-the-case-of-elon-musk-vs-sam-altman/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T22:47:51+00:00",
+      "summary": "Here's what the biggest tech court case of the year is all about.",
+      "score": 44.5,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_01d432bf40",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "0bf81724e2698ed4",
+      "title": "Elon Musk’s SpaceXAI has been bleeding staff since its merger",
+      "link": "https://techcrunch.com/2026/05/14/elon-musks-spacexai-has-been-bleeding-staff-since-its-merger/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T21:30:44+00:00",
+      "summary": "More than 50 employees have reportedly left Elon Musk’s newly merged SpaceXAI since February, raising questions about burnout, leadership changes, talent poaching, and whether liquidity events weakened retention incentives.",
+      "score": 44.5,
+      "grade": "C",
+      "relation": "follow-up",
+      "event_id": "evt_007f2294d5",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "487ec79ca2bbf583",
+      "title": "What happens when AI starts building itself?",
+      "link": "https://techcrunch.com/2026/05/14/what-happens-when-ai-starts-building-itself/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T19:57:20+00:00",
+      "summary": "Richard Socher's new $650 million startup wants to build an AI that can research and improve itself indefinitely — and he insists it will actually ship products.",
+      "score": 44.5,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_0165fe1490",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "cf8d9ea043c5f12d",
+      "title": "Cisco announces record revenue and 4,000 layoffs in the same day",
+      "link": "https://arstechnica.com/information-technology/2026/05/cisco-announces-record-revenue-and-4000-layoffs-in-the-same-day/",
+      "source": "ArsTechnica",
+      "source_tier": 2,
+      "published": "2026-05-14T16:47:43+00:00",
+      "summary": "Layoffs are \"not a savings-driven restructure,\" CFO says.",
+      "score": 44.4,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_0011fb2c15",
+      "cross_sources": [
+        "ArsTechnica"
+      ]
+    },
+    {
+      "id": "4e06b212658b5617",
+      "title": "Cerebras raises $5.5B, then stock pops $108%, in the first huge tech IPO of 2026",
+      "link": "https://techcrunch.com/2026/05/14/cerebras-raises-5-5b-kicking-off-2026s-ipo-season-with-a-bang/",
+      "source": "TechCrunch",
+      "source_tier": 2,
+      "published": "2026-05-14T16:30:02+00:00",
+      "summary": "A year ago, it looked like this day would never happen for Cerebras.",
+      "score": 43.8,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_001b33b357",
+      "cross_sources": [
+        "TechCrunch"
+      ]
+    },
+    {
+      "id": "093d57b99f63648d",
+      "title": "Trump’s Tech Posse in China, Who’s Winning in Musk v. Altman, and Hantavirus Conspiracy Theories",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-trump-tech-posse-china-musk-v-altman-trial-hantavirus-conspiracy-theories/",
+      "source": "Wired",
+      "source_tier": 2,
+      "published": "2026-05-14T19:04:47+00:00",
+      "summary": "Today on Uncanny Valley, we discuss how Donald Trump’s visit to China could influence conversations between world leaders at a moment when the economic and foreign policy stakes couldn’t be higher.",
+      "score": 43.5,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_01ea921442",
+      "cross_sources": [
+        "Wired"
+      ]
+    },
+    {
+      "id": "de36439cbd8a994c",
+      "title": "A Coding Implementation to Master GPU Computing with CuPy, Custom CUDA Kernels, Streams, Sparse Matrices, and Profiling",
+      "link": "https://www.marktechpost.com/2026/05/14/a-coding-implementation-to-master-gpu-computing-with-cupy-custom-cuda-kernels-streams-sparse-matrices-and-profiling/",
+      "source": "MarkTechPost",
+      "source_tier": 3,
+      "published": "2026-05-14T23:21:09+00:00",
+      "summary": "In this tutorial, we delve into CuPy as a powerful GPU-accelerated alternative to NumPy for high-performance numerical computing in Python. We start by inspecting the available CUDA device, checking the CuPy version, runtime details, GPU memory, and compute capability so that we understand the hardware environment before running heavy computations. Then, we compare NumPy and […] The post A Coding Implementation to Master GPU Computing with CuPy, Custom CUDA Kernels, Streams, Sparse Matrices, and",
+      "score": 42.0,
+      "grade": "C",
+      "relation": "new",
+      "event_id": "evt_001a23a739",
+      "cross_sources": [
+        "MarkTechPost"
+      ]
+    },
+    {
+      "id": "995692195a4a8ca8",
+      "title": "PROMETHEUS: Automating Deep Causal Research Integrating Text, Data and Models",
+      "link": "https://arxiv.org/abs/2605.12835",
+      "source": "arXiv AI",
+      "source_tier": 3,
+      "published": "2026-05-14T04:00:00+00:00",
+      "summary": "arXiv:2605.12835v1 Announce Type: new Abstract: Large language models can extract local causal claims from text, but those claims become more useful when organized as persistent, navigable world models rather than as flat summaries. We introduce PROMETHEUS, a framework that turns retrieved literature, filings, reviews, reports, agent traces, source data, code, simulations, and scientific models into causal atlases: sheaf-like families of local causal predictive-state models over an explicit cove",
+      "score": 41.3,
+      "grade": "C",
+      "relation": "update",
+      "event_id": "evt_00fdb81e3b",
+      "cross_sources": [
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv AI",
+        "arXiv ML"
+      ]
+    },
+    {
+      "id": "3a635239340e855e",
+      "title": "OpenAI launches DeployCo to help businesses build around intelligence",
+      "link": "https://openai.com/index/openai-launches-the-deployment-company",
+      "source": "OpenAI",
+      "source_tier": 1,
+      "published": "2026-05-11T06:00:00+00:00",
+      "summary": "OpenAI launches DeployCo, a new enterprise deployment company built to help organizations bring frontier AI into production and turn it into measurable business impact.",
+      "score": 41.3,
+      "grade": "C",
+      "relation": "update",
+      "event_id": "evt_019c393a9b",
+      "cross_sources": [
+        "OpenAI",
+        "OpenAI",
+        "OpenAI",
+        "OpenAI",
+        "OpenAI"
+      ]
+    },
+    {
+      "id": "6b1105ad0f2c7ade",
+      "title": "Microsoft at NSDI 2026: Advances in large-scale networked systems",
+      "link": "https://www.microsoft.com/en-us/research/blog/microsoft-at-nsdi-2026-advances-in-large-scale-networked-systems/",
+      "source": "Microsoft Research",
+      "source_tier": 1,
+      "published": "2026-05-05T16:00:00+00:00",
+      "summary": "Microsoft researchers share advances in building and operating large-scale distributed systems, spanning datacenters, networking, and the growing intersection with AI during NSDI ’26. The post Microsoft at NSDI 2026: Advances in large-scale networked systems appeared first on Microsoft Research .",
+      "score": 40.8,
+      "grade": "C",
+      "relation": "update",
+      "event_id": "evt_0102420056",
+      "cross_sources": [
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research",
+        "Microsoft Research"
+      ]
+    }
+  ]
+}
