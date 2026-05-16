@@ -59,6 +59,25 @@ def export_daily_json(articles: list[dict], date_str: str | None = None):
         json.dump(digest, f, ensure_ascii=False, indent=2)
     print(f"  [OK] Updated {latest_path}")
 
+    # Update manifest
+    export_manifest()
+
+
+def export_manifest():
+    """Scan data dir and write manifest.json with all available dates."""
+    if not os.path.isdir(DATA_DIR):
+        return
+    dates = []
+    for fname in os.listdir(DATA_DIR):
+        if fname.startswith("digest-") and fname.endswith(".json"):
+            dates.append(fname[7:-5])
+    dates.sort(reverse=True)
+    manifest = {"dates": dates}
+    manifest_path = os.path.join(DATA_DIR, "manifest.json")
+    with open(manifest_path, "w", encoding="utf-8") as f:
+        json.dump(manifest, f, ensure_ascii=False)
+    print(f"  [OK] Exported manifest ({len(dates)} dates) to {manifest_path}")
+
 
 def list_available_dates() -> list[str]:
     """List all dates that have digest files."""
