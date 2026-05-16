@@ -312,16 +312,26 @@ async function loadData(date) {
 }
 
 async function loadAvailableDates() {
-  // Try today first, then walk backwards
-  const dates = [];
+  // Build candidate date list (today ~ 30 days back)
+  const candidates = [];
   const d = new Date();
   for (let i = 0; i < 30; i++) {
-    const ds = d.toISOString().slice(0, 10);
-    const resp = await fetch(`data/digest-${ds}.json`);
-    if (resp.ok) dates.push(ds);
+    candidates.push(d.toISOString().slice(0, 10));
     d.setDate(d.getDate() - 1);
   }
-  return dates;
+  // Parallel probe — much faster than sequential 404 waits
+  const results = await Promise.allSettled(
+    candidates.map(async ds => {
+      const resp = await fetch(`data/digest-${ds}.json`);
+      if (!resp.ok) throw new Error();
+      return ds;
+    })
+  );
+  const dates = [];
+  for (const r of results) {
+    if (r.status === 'fulfilled') dates.push(r.value);
+  }
+  return dates.sort().reverse();
 }
 
 // ── Rendering ──────────────────────────────────────────────────
@@ -536,12 +546,23 @@ async function init() {
     return;
   }
 
-  state.availableDates = await loadAvailableDates();
-  if (state.availableDates.length > 0) {
-    state.currentDate = state.availableDates[0];
+  // Step 1: Load latest.json directly — single request, fast
+  const latestResp = await fetch('data/latest.json');
+  if (latestResp.ok) {
+    state.allData = await latestResp.json();
+    state.currentDate = state.allData.date;
     document.getElementById('dateLabel').textContent = formatDateLabel(state.currentDate);
+    buildSourceList();
+    render();
+  } else {
+    state.allData = null;
+    render();
   }
-  await refreshView();
+
+  // Step 2: In background, discover available dates for navigation
+  loadAvailableDates().then(dates => {
+    state.availableDates = dates;
+  });
 }
 
 init();
